@@ -1,0 +1,155 @@
+/* Gaya Utama */
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f0f2f5;
+}
+
+.text-primary-app {
+    color: #753EC3 !important;
+}
+
+/* Container Card */
+.app-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 30px;
+    margin-top: 30px;
+    transition: all 0.3s ease;
+}
+
+.card-header-section {
+    border-bottom: 2px solid #eeeeee;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+.app-card h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+/* Form Styling */
+.form-label-custom {
+    font-weight: 600;
+    color: #4a4a4a;
+}
+
+.form-control {
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    padding: 10px 15px;
+    transition: border-color 0.3s;
+}
+
+.form-control:focus {
+    border-color: #753EC3;
+    box-shadow: 0 0 0 0.2rem rgba(117, 62, 195, 0.25);
+}
+
+/* Tombol Kirim */
+.btn-kirim {
+    background-color: #753EC3;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    text-align: center;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-top: 15px;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    box-shadow: 0 4px 6px rgba(117, 62, 195, 0.4);
+}
+
+.btn-kirim:hover {
+    background-color: #5b2d99;
+    transform: translateY(-2px);
+    color: white;
+}
+
+/* File Upload Styling */
+.file-upload-box {
+    border: 2px dashed #753EC3;
+    border-radius: 8px;
+    padding: 25px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background-color: #f7f3ff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.file-upload-box:hover {
+    background-color: #ede7f6;
+    border-color: #5b2d99;
+}
+
+.file-input {
+    display: none !important;
+}
+
+.file-upload-label {
+    display: block;
+    color: #753EC3;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.icon-upload {
+    font-size: 40px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.file-name {
+    display: block;
+    margin-top: 5px;
+    font-size: 14px;
+    color: #6c757d;
+    font-weight: 400;
+    word-break: break-all;
+}
+
+/* Mode Revisi */
+.card-revisi-mode {
+    border: 3px solid #ffc107;
+    box-shadow: 0 0 20px rgba(255, 193, 7, 0.5);
+}
+
+.card-revisi-mode .card-header-section {
+    border-bottom: 2px solid #ffc107;
+}
+
+.card-revisi-mode .text-danger {
+    color: #dc3545 !important;
+}
+
+.card-revisi-mode .btn-kirim {
+    background-color: #dc3545;
+    box-shadow: 0 4px 6px rgba(220, 53, 69, 0.4);
+}
+
+.card-revisi-mode .btn-kirim:hover {
+    background-color: #c82333;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+    .app-card {
+        padding: 20px;
+        margin-top: 15px;
+    }
+    .app-card h1 {
+        font-size: 1.5rem;
+    }
+    .btn-kirim {
+        font-size: 1rem;
+        padding: 10px;
+    }
+}
